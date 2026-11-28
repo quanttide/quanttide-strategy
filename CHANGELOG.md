@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `data/profile` 子模块更新：`qtclass/index.md` 的「招聘与课堂并轨」改分级——招聘考核与课堂考核各用自己的标准，通过一门课不等于通过招聘；课堂是三条正式通道之一，不再是唯一通道
 - 实验室子模块改名：`examples/default` → `examples/quanttide-strategy-lab`（仓 quanttide-laboratory-of-strategy-management → quanttide-strategy-lab）
 
 
