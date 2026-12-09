@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `data/context`、`data/profile`、`data/journal` 三个子模块并入 quanttide-econ 的公司战略内容：语境七篇（招聘博弈、平台投资、演化、动机、方案评析、思维对比、需求澄清）、`qttech/mechanism/` 三条人才机制档案与 `qttech/scarcity/`、招聘博弈日志 `2026-08-09`
 - `data/profile` 子模块更新：`qtclass/index.md` 的「招聘与课堂并轨」改分级——招聘考核与课堂考核各用自己的标准，通过一门课不等于通过招聘；课堂是三条正式通道之一，不再是唯一通道
 - 实验室子模块改名：`examples/default` → `examples/quanttide-strategy-lab`（仓 quanttide-laboratory-of-strategy-management → quanttide-strategy-lab）
 
