@@ -60,9 +60,6 @@
 [submodule "apps/qtcloud-strategy"]
 	path = apps/qtcloud-strategy
 	url = https://github.com/quanttide/qtcloud-strategy.git
-[submodule "apps/qtstrategy"]
-	path = apps/qtstrategy
-	url = https://github.com/quanttide/qtstrategy.git
 [submodule "packages/quanttide-strategy-toolkit"]
 	path = packages/quanttide-strategy-toolkit
 	url = https://github.com/quanttide/quanttide-strategy-toolkit.git
